@@ -1,0 +1,1372 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glitchbox</title>
+<meta name="theme-color" content="#181b23">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Glitchbox">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #e6e1d4;
+    --raised: #f3efe6;
+    --line: #c8c1af;
+    --ink: #22242b;
+    --muted: #63625b;
+    --cyan: #08848b;
+    --red: #d61f52;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #181b23;
+      --raised: #252a37;
+      --line: #363c4d;
+      --ink: #e4e6ee;
+      --muted: #949aad;
+      --cyan: #2bd6dd;
+      --red: #ff4373;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #181b23;
+    --raised: #252a37;
+    --line: #363c4d;
+    --ink: #e4e6ee;
+    --muted: #949aad;
+    --cyan: #2bd6dd;
+    --red: #ff4373;
+    color-scheme: dark;
+  }
+  :root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); background: var(--bg); }
+  *, *::before, *::after { box-sizing: inherit; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Archivo, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; color: inherit; }
+
+  .top {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    max-width: 1400px; margin: 0 auto; padding: 14px 16px 8px;
+  }
+  .logo {
+    margin: 0;
+    font-size: clamp(32px, 9vw, 52px);
+    font-weight: 900;
+    font-stretch: 125%;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    --split: 2;
+    text-shadow:
+      calc(var(--split) * 1px) 0 var(--red),
+      calc(var(--split) * -1px) 0 var(--cyan);
+    transition: text-shadow .12s linear;
+  }
+
+  .layout { max-width: 1400px; margin: 0 auto; padding: 0 16px 40px; }
+  .deck { display: contents; }
+
+  .stage {
+    position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+    background: var(--bg); padding: 6px 0 10px;
+  }
+  .screen {
+    position: relative; background: #000; border-radius: 10px; overflow: hidden;
+    display: flex; justify-content: center; align-items: center;
+    border: 1px solid var(--line);
+  }
+  #gl { display: block; max-width: 100%; max-height: 38vh; width: auto; height: auto; }
+  .rec-badge {
+    position: absolute; top: 10px; left: 10px;
+    display: flex; align-items: center; gap: 6px;
+    background: rgba(0,0,0,.6); color: #fff; font-size: 13px; font-weight: 700;
+    padding: 4px 9px; border-radius: 4px; font-variant-numeric: tabular-nums;
+  }
+  .rec-badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ff3358; }
+  .rec-badge[hidden] { display: none; }
+  .progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,.15); }
+  .progress[hidden] { display: none; }
+  .progress i { display: block; height: 100%; width: 0; background: #ff3358; }
+
+  .transport { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; padding: 9px 14px;
+    background: var(--raised); border: 1px solid var(--line); border-radius: 8px;
+    font-size: 15px; font-weight: 600; cursor: pointer;
+  }
+  .btn.icon { width: 48px; justify-content: center; padding: 9px 0; font-size: 14px; letter-spacing: -0.1em; }
+  .load { position: relative; overflow: hidden; }
+  .load input {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    opacity: 0; cursor: pointer; font-size: 100px; margin: 0;
+  }
+  .load.is-disabled { opacity: .45; pointer-events: none; }
+  .load:has(input:focus-visible) { outline: 2px solid var(--cyan); outline-offset: 2px; }
+  .drop-hint { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center;
+    background: rgba(0,0,0,.55); color: #fff; font-size: 22px; font-weight: 750; font-stretch: 115%; }
+  body.dragging .drop-hint { display: flex; }
+  .btn:hover:not(:disabled) { border-color: var(--ink); }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+  .btn .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--red); flex: none; }
+  .btn.recording .dot { border-radius: 2px; }
+  .btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  .status { margin: 10px 0 0; font-size: 15px; min-height: 1.45em; max-width: 62ch; }
+  .note { margin: 4px 0 0; font-size: 13px; color: var(--muted); max-width: 62ch; }
+  .save-row { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
+  .save-row[hidden] { display: none; }
+  .save-row .meta { font-size: 14px; color: var(--muted); }
+
+  .presets {
+    display: flex; gap: 6px; overflow-x: auto; padding: 16px 0 6px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .presets::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; padding: 8px 14px; min-height: 40px;
+    border: 1px solid var(--line); border-radius: 999px; background: transparent;
+    font-size: 14px; font-weight: 650; font-stretch: 112%; cursor: pointer;
+  }
+  .chip:hover { border-color: var(--ink); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  .rack { margin-top: 10px; }
+  .mod { border-top: 1px solid var(--line); padding: 8px 0 12px; }
+  .mod:last-child { border-bottom: 1px solid var(--line); }
+  .power {
+    display: flex; align-items: center; gap: 10px; width: 100%;
+    background: none; border: 0; padding: 8px 0; cursor: pointer; text-align: left;
+    font-size: 17px; font-weight: 750; font-stretch: 115%;
+  }
+  .led {
+    width: 10px; height: 10px; border-radius: 50%; flex: none;
+    background: var(--line); box-shadow: inset 0 0 0 1px rgba(0,0,0,.2);
+  }
+  .mod[data-on="true"] .led { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+  .power .state { margin-left: auto; font-size: 13px; font-weight: 500; font-stretch: 100%; color: var(--muted); }
+  .mod-body { transition: opacity .15s; }
+  .mod[data-on="false"] .mod-body { opacity: .42; }
+
+  .ctl { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 12px; padding: 3px 0; }
+  .ctl label { font-size: 14px; color: var(--muted); }
+  .ctl output { font-size: 14px; font-variant-numeric: tabular-nums; }
+  .ctl input { grid-column: 1 / -1; }
+
+  input[type="range"] {
+    -webkit-appearance: none; appearance: none;
+    width: 100%; height: 30px; margin: 0; background: transparent; cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-runnable-track {
+    height: 4px; border-radius: 2px;
+    background: linear-gradient(to right, var(--cyan) 0 var(--fill, 0%), var(--line) var(--fill, 0%) 100%);
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none;
+    width: 14px; height: 24px; margin-top: -10px; border-radius: 3px;
+    border: 1px solid var(--ink);
+    background: linear-gradient(var(--ink), var(--ink)) center / 100% 2px no-repeat, var(--raised);
+  }
+  input[type="range"]::-moz-range-track { height: 4px; border-radius: 2px; background: var(--line); }
+  input[type="range"]::-moz-range-progress { height: 4px; border-radius: 2px; background: var(--cyan); }
+  input[type="range"]::-moz-range-thumb {
+    width: 12px; height: 22px; border-radius: 3px; border: 1px solid var(--ink);
+    background: linear-gradient(var(--ink), var(--ink)) center / 100% 2px no-repeat, var(--raised);
+  }
+
+  .btn:focus-visible, .chip:focus-visible, .power:focus-visible, input[type="range"]:focus-visible {
+    outline: 2px solid var(--cyan); outline-offset: 2px;
+  }
+  .vh { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; left: 0; top: 0; }
+
+  @media (min-width: 960px) {
+    html, body { height: 100%; }
+    body { display: flex; flex-direction: column; }
+    .top { width: 100%; padding: 22px 28px 14px; }
+    .layout {
+      flex: 1; min-height: 0; width: 100%;
+      display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 32px;
+      padding: 0 28px 24px;
+    }
+    .deck { display: block; min-height: 0; overflow-y: auto; }
+    .stage { position: static; padding-top: 0; }
+    #gl { max-height: 62vh; }
+    .presets { flex-wrap: wrap; overflow: visible; }
+    .rack { margin-top: 0; min-height: 0; overflow-y: auto; padding-right: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .logo, .mod-body { transition: none; }
+  }
+</style>
+</head>
+<body>
+  <header class="top">
+    <h1 class="logo" id="logo">Glitchbox</h1>
+    <label class="btn primary load" id="load">
+      <span>Carica video</span>
+      <input type="file" id="file" accept="video/*,.mp4,.mov,.webm,.m4v">
+    </label>
+  </header>
+
+  <main class="layout">
+    <section class="deck" aria-label="Anteprima">
+      <div class="stage">
+        <div class="screen">
+          <canvas id="gl" width="960" height="540" aria-label="Anteprima del video con gli effetti"></canvas>
+          <div class="rec-badge" id="recBadge" hidden>REC <span id="recTime">0:00</span></div>
+          <div class="progress" id="progress" hidden><i id="progressBar"></i></div>
+        </div>
+      </div>
+
+      <div class="transport">
+        <button class="btn icon" id="play" type="button" disabled aria-label="Riproduci"><span id="playIcon" aria-hidden="true">▶&#xFE0E;</span></button>
+        <button class="btn" id="export" type="button" disabled><span class="dot" aria-hidden="true"></span><span id="exportLabel">Esporta video</span></button>
+        <button class="btn" id="snap" type="button">Salva frame</button>
+      </div>
+      <p class="status" id="status" role="status">Gli effetti sono già attivi sulle barre di colore. Carica un video per applicarli al tuo.</p>
+      <div class="save-row" id="saveRow" hidden>
+        <button class="btn primary" id="save" type="button">Salva video</button>
+        <span class="meta" id="saveMeta"></span>
+      </div>
+      <p class="note">Il video resta sul tuo dispositivo: tutta l'elaborazione avviene nel browser.</p>
+
+      <div class="presets" id="presets" role="group" aria-label="Preset"></div>
+    </section>
+
+    <section class="rack" id="rack" aria-label="Effetti"></section>
+  </main>
+
+  <div class="drop-hint" aria-hidden="true">Rilascia il video qui</div>
+  <video id="v" class="vh" playsinline webkit-playsinline preload="auto" loop></video>
+
+<script>
+/* Rewrites the recorder's file header so players and social apps read the real duration */
+const Remux = (() => {
+  /* ---------- shared helpers ---------- */
+  const fourcc = (b, o) => String.fromCharCode(b[o], b[o + 1], b[o + 2], b[o + 3]);
+  function concat(parts) {
+    let n = 0;
+    for (const p of parts) n += p.length;
+    const out = new Uint8Array(n);
+    let o = 0;
+    for (const p of parts) { out.set(p, o); o += p.length; }
+    return out;
+  }
+  function box(t, ...parts) {
+    const body = concat(parts);
+    const out = new Uint8Array(8 + body.length);
+    new DataView(out.buffer).setUint32(0, out.length);
+    for (let i = 0; i < 4; i++) out[4 + i] = t.charCodeAt(i);
+    out.set(body, 8);
+    return out;
+  }
+  function full(t, version, flags, ...parts) {
+    return box(t, new Uint8Array([version, (flags >> 16) & 255, (flags >> 8) & 255, flags & 255]), ...parts);
+  }
+  function u32s(values) {
+    const a = new Uint8Array(values.length * 4);
+    const dv = new DataView(a.buffer);
+    for (let i = 0; i < values.length; i++) dv.setUint32(i * 4, values[i] >>> 0);
+    return a;
+  }
+  function i32s(values) {
+    const a = new Uint8Array(values.length * 4);
+    const dv = new DataView(a.buffer);
+    for (let i = 0; i < values.length; i++) dv.setInt32(i * 4, values[i] | 0);
+    return a;
+  }
+  function u64s(values) {
+    const a = new Uint8Array(values.length * 8);
+    const dv = new DataView(a.buffer);
+    for (let i = 0; i < values.length; i++) dv.setBigUint64(i * 8, BigInt(values[i]));
+    return a;
+  }
+
+  /* ---------- MP4: fragmented -> regular, with real durations ---------- */
+  function readBoxes(b, dv, start, end) {
+    const out = [];
+    let o = start;
+    while (o + 8 <= end) {
+      let size = dv.getUint32(o);
+      const t = fourcc(b, o + 4);
+      let h = 8;
+      if (size === 1) { size = Number(dv.getBigUint64(o + 8)); h = 16; }
+      else if (size === 0) size = end - o;
+      if (size < h || o + size > end) break;
+      out.push({ type: t, start: o, end: o + size, data: o + h });
+      o += size;
+    }
+    return out;
+  }
+  const find = (list, t) => list.find((x) => x.type === t);
+  const findAll = (list, t) => list.filter((x) => x.type === t);
+  const kids = (b, dv, bx) => readBoxes(b, dv, bx.data, bx.end);
+  const flags24 = (b, o) => (b[o + 1] << 16) | (b[o + 2] << 8) | b[o + 3];
+
+  function mp4(ab) {
+    const b = new Uint8Array(ab), dv = new DataView(ab);
+    const top = readBoxes(b, dv, 0, b.length);
+    const moov = find(top, 'moov');
+    const moofs = findAll(top, 'moof');
+    if (!moov || !moofs.length) return null;
+    const ftyp = find(top, 'ftyp');
+    const mk = kids(b, dv, moov);
+    const mvhd = find(mk, 'mvhd');
+    if (!mvhd) return null;
+    const mvV = b[mvhd.data];
+    const mvTs = dv.getUint32(mvhd.data + (mvV ? 20 : 12));
+
+    const trex = {};
+    const mvex = find(mk, 'mvex');
+    if (mvex) for (const t of findAll(kids(b, dv, mvex), 'trex')) {
+      trex[dv.getUint32(t.data + 4)] = { dur: dv.getUint32(t.data + 12), size: dv.getUint32(t.data + 16), flags: dv.getUint32(t.data + 20) };
+    }
+
+    const tracks = new Map();
+    for (const trak of findAll(mk, 'trak')) {
+      const tk = kids(b, dv, trak);
+      const tkhd = find(tk, 'tkhd'), mdia = find(tk, 'mdia');
+      if (!tkhd || !mdia) continue;
+      const tkV = b[tkhd.data];
+      const id = dv.getUint32(tkhd.data + (tkV ? 20 : 12));
+      const md = kids(b, dv, mdia);
+      const mdhd = find(md, 'mdhd'), hdlr = find(md, 'hdlr'), minf = find(md, 'minf');
+      if (!mdhd || !hdlr || !minf) continue;
+      const mdV = b[mdhd.data];
+      const ts = dv.getUint32(mdhd.data + (mdV ? 20 : 12));
+      const mi = kids(b, dv, minf);
+      const stbl = find(mi, 'stbl');
+      const stsd = stbl && find(kids(b, dv, stbl), 'stsd');
+      if (!stsd) continue;
+      const mhd = mi.find((x) => /^(vmhd|smhd|nmhd|sthd|hmhd)$/.test(x.type));
+      const dinf = find(mi, 'dinf');
+      tracks.set(id, {
+        id, ts, tkV, mdV,
+        tkhd: b.slice(tkhd.start, tkhd.end),
+        mdhd: b.slice(mdhd.start, mdhd.end),
+        hdlr: b.slice(hdlr.start, hdlr.end),
+        mhd: mhd ? b.slice(mhd.start, mhd.end) : full('nmhd', 0, 0),
+        dinf: dinf ? b.slice(dinf.start, dinf.end) : box('dinf', full('dref', 0, 0, u32s([1]), full('url ', 0, 1))),
+        stsd: b.slice(stsd.start, stsd.end),
+        first: undefined,
+        size: [], dur: [], sync: [], cts: [], off: [],
+      });
+    }
+    if (!tracks.size) return null;
+
+    for (const moof of moofs) {
+      let prevEnd = moof.start, firstTraf = true;
+      for (const traf of findAll(kids(b, dv, moof), 'traf')) {
+        const tk = kids(b, dv, traf);
+        const tfhd = find(tk, 'tfhd');
+        if (!tfhd) continue;
+        const fl = flags24(b, tfhd.data);
+        let p = tfhd.data + 4;
+        const id = dv.getUint32(p); p += 4;
+        let base = (fl & 0x20000) || firstTraf ? moof.start : prevEnd;
+        if (fl & 1) { base = Number(dv.getBigUint64(p)); p += 8; }
+        if (fl & 2) p += 4;
+        const tr = trex[id] || { dur: 0, size: 0, flags: 0 };
+        let dDur = tr.dur, dSize = tr.size, dFlags = tr.flags;
+        if (fl & 8) { dDur = dv.getUint32(p); p += 4; }
+        if (fl & 0x10) { dSize = dv.getUint32(p); p += 4; }
+        if (fl & 0x20) { dFlags = dv.getUint32(p); p += 4; }
+        firstTraf = false;
+        const T = tracks.get(id);
+        const tfdt = find(tk, 'tfdt');
+        if (T && tfdt && T.first === undefined) {
+          T.first = b[tfdt.data] ? Number(dv.getBigUint64(tfdt.data + 4)) : dv.getUint32(tfdt.data + 4);
+        }
+        let cursor = base;
+        for (const trun of findAll(tk, 'trun')) {
+          const v = b[trun.data], tf = flags24(b, trun.data);
+          let q = trun.data + 4;
+          const n = dv.getUint32(q); q += 4;
+          let off = cursor;
+          if (tf & 1) { off = base + dv.getInt32(q); q += 4; }
+          let firstFlags = null;
+          if (tf & 4) { firstFlags = dv.getUint32(q); q += 4; }
+          for (let i = 0; i < n; i++) {
+            let dur = dDur, size = dSize, sflags = dFlags, cts = 0;
+            if (tf & 0x100) { dur = dv.getUint32(q); q += 4; }
+            if (tf & 0x200) { size = dv.getUint32(q); q += 4; }
+            if (tf & 0x400) { sflags = dv.getUint32(q); q += 4; }
+            if (i === 0 && firstFlags !== null) sflags = firstFlags;
+            if (tf & 0x800) { cts = v ? dv.getInt32(q) : dv.getUint32(q); q += 4; }
+            if (off + size > b.length) throw new Error('sample outside file');
+            if (T) {
+              T.size.push(size); T.dur.push(dur); T.cts.push(cts); T.off.push(off);
+              T.sync.push(!(sflags & 0x10000));
+            }
+            off += size;
+          }
+          cursor = off;
+        }
+        prevEnd = cursor;
+      }
+    }
+
+    const list = [...tracks.values()].filter((T) => T.size.length);
+    if (!list.length) return null;
+    const startSec = Math.min(...list.map((T) => (T.first || 0) / T.ts));
+
+    // Interleave samples into ~0.5 s chunks ordered by time
+    const chunks = [];
+    for (const T of list) {
+      T.chunkCounts = [];
+      T.delaySec = (T.first || 0) / T.ts - startSec;
+      let t = 0, cStart = -1, cT = 0;
+      for (let i = 0; i < T.size.length; i++) {
+        const contiguous = i > 0 && T.off[i] === T.off[i - 1] + T.size[i - 1];
+        if (cStart < 0 || !contiguous || (t - cT) / T.ts >= 0.5) {
+          if (cStart >= 0) chunks.push({ T, first: cStart, count: i - cStart, at: T.delaySec + cT / T.ts });
+          cStart = i; cT = t;
+        }
+        t += T.dur[i];
+      }
+      chunks.push({ T, first: cStart, count: T.size.length - cStart, at: T.delaySec + cT / T.ts });
+      T.total = t;
+    }
+    chunks.sort((a, c) => a.at - c.at || a.T.id - c.T.id);
+    let payload = 0;
+    for (const c of chunks) {
+      c.bytes = 0;
+      for (let i = c.first; i < c.first + c.count; i++) c.bytes += c.T.size[i];
+      c.T.chunkCounts.push(c.count);
+      payload += c.bytes;
+    }
+    const big = payload + 1e7 > 0xFFFFFFFF;
+
+    function runs(arr) {
+      const out = [];
+      for (const x of arr) {
+        const last = out[out.length - 1];
+        if (last && last[1] === x) last[0]++;
+        else out.push([1, x]);
+      }
+      return out;
+    }
+    function setDur(raw, v, value, versionedOffsetV0, versionedOffsetV1) {
+      const out = raw.slice();
+      const odv = new DataView(out.buffer);
+      if (v) odv.setBigUint64(8 + versionedOffsetV1, BigInt(Math.round(value)));
+      else odv.setUint32(8 + versionedOffsetV0, Math.min(0xFFFFFFFF, Math.round(value)));
+      return out;
+    }
+
+    function buildMoov(offsets) {
+      let movieDur = 0;
+      const traks = list.map((T) => {
+        const delayMv = Math.round(T.delaySec * mvTs);
+        const durMv = Math.round(T.total / T.ts * mvTs);
+        movieDur = Math.max(movieDur, delayMv + durMv);
+        const stts = full('stts', 0, 0, u32s([runs(T.dur).length]), u32s(runs(T.dur).flat()));
+        let ctts = new Uint8Array(0);
+        if (T.cts.some((x) => x !== 0)) {
+          const r = runs(T.cts);
+          const neg = T.cts.some((x) => x < 0);
+          const body = [];
+          for (const [cnt, val] of r) body.push(u32s([cnt]), neg ? i32s([val]) : u32s([val]));
+          ctts = full('ctts', neg ? 1 : 0, 0, u32s([r.length]), ...body);
+        }
+        let stss = new Uint8Array(0);
+        if (T.sync.some((s) => !s)) {
+          const idx = [];
+          T.sync.forEach((s, i) => { if (s) idx.push(i + 1); });
+          stss = full('stss', 0, 0, u32s([idx.length]), u32s(idx));
+        }
+        const uniform = T.size.every((s) => s === T.size[0]);
+        const stsz = uniform
+          ? full('stsz', 0, 0, u32s([T.size[0], T.size.length]))
+          : full('stsz', 0, 0, u32s([0, T.size.length]), u32s(T.size));
+        const sc = [];
+        T.chunkCounts.forEach((cnt, i) => {
+          const last = sc[sc.length - 1];
+          if (!last || last[1] !== cnt) sc.push([i + 1, cnt, 1]);
+        });
+        const stsc = full('stsc', 0, 0, u32s([sc.length]), u32s(sc.flat()));
+        const offs = offsets ? offsets.get(T) : new Array(T.chunkCounts.length).fill(0);
+        const stco = big ? full('co64', 0, 0, u32s([offs.length]), u64s(offs)) : full('stco', 0, 0, u32s([offs.length]), u32s(offs));
+        let edts = new Uint8Array(0);
+        if (delayMv > 0) {
+          edts = box('edts', full('elst', 0, 0, u32s([2]), u32s([delayMv]), i32s([-1]), u32s([0x10000]),
+            u32s([durMv]), i32s([0]), u32s([0x10000])));
+        }
+        return box('trak',
+          setDur(T.tkhd, T.tkV, delayMv + durMv, 20, 28),
+          edts,
+          box('mdia',
+            setDur(T.mdhd, T.mdV, T.total, 16, 24),
+            T.hdlr,
+            box('minf', T.mhd, T.dinf, box('stbl', T.stsd, stts, ctts, stss, stsz, stsc, stco))));
+      });
+      const mvhdOut = setDur(b.slice(mvhd.start, mvhd.end), mvV, movieDur, 16, 24);
+      return box('moov', mvhdOut, ...traks);
+    }
+
+    const ftypOut = ftyp ? b.slice(ftyp.start, ftyp.end) : box('ftyp', new TextEncoder().encode('isom'), u32s([512]), new TextEncoder().encode('isomiso2mp41'));
+    const moovSize = buildMoov(null).length;
+    const mdatHeadLen = payload + 8 > 0xFFFFFFFF ? 16 : 8;
+    let pos = ftypOut.length + moovSize + mdatHeadLen;
+    const offsets = new Map(list.map((T) => [T, []]));
+    for (const c of chunks) { c.dest = pos; offsets.get(c.T).push(pos); pos += c.bytes; }
+    const moovOut = buildMoov(offsets);
+    if (moovOut.length !== moovSize) throw new Error('moov size mismatch');
+
+    const mdatHead = new Uint8Array(mdatHeadLen);
+    const hdv = new DataView(mdatHead.buffer);
+    if (mdatHeadLen === 16) { hdv.setUint32(0, 1); hdv.setBigUint64(8, BigInt(payload + 16)); }
+    else hdv.setUint32(0, payload + 8);
+    mdatHead.set([109, 100, 97, 116], 4);
+
+    const parts = [ftypOut, moovOut, mdatHead];
+    for (const c of chunks) {
+      const T = c.T;
+      let s = T.off[c.first], e = s;
+      for (let i = c.first; i < c.first + c.count; i++) {
+        if (T.off[i] !== e) { parts.push(b.subarray(s, e)); s = T.off[i]; e = s; }
+        e += T.size[i];
+      }
+      parts.push(b.subarray(s, e));
+    }
+    return parts;
+  }
+
+  /* ---------- WebM: write the missing Duration ---------- */
+  function vint(b, o, keepMarker) {
+    const first = b[o];
+    let len = 1, mask = 0x80;
+    while (len <= 8 && !(first & mask)) { len++; mask >>= 1; }
+    if (len > 8) throw new Error('bad vint');
+    let v = keepMarker ? first : (first & (mask - 1));
+    let ones = (first & (mask - 1)) === mask - 1;
+    for (let i = 1; i < len; i++) { v = v * 256 + b[o + i]; if (b[o + i] !== 255) ones = false; }
+    return { v, len, unknown: !keepMarker && ones };
+  }
+  function size8(n) {
+    const a = new Uint8Array(8);
+    a[0] = 1;
+    for (let i = 7; i >= 1; i--) { a[i] = n % 256; n = Math.floor(n / 256); }
+    return a;
+  }
+  function webm(ab, durMs) {
+    const b = new Uint8Array(ab);
+    let o = 0;
+    let id = vint(b, o, true);
+    if (id.v !== 0x1A45DFA3) return null;
+    let sz = vint(b, o + id.len);
+    o += id.len + sz.len + sz.v;
+    id = vint(b, o, true);
+    if (id.v !== 0x18538067) return null;
+    const segSizeOff = o + id.len;
+    const seg = vint(b, segSizeOff);
+    const segData = segSizeOff + seg.len;
+    const segEnd = seg.unknown ? b.length : Math.min(b.length, segData + seg.v);
+    o = segData;
+    while (o < segEnd) {
+      const eid = vint(b, o, true), es = vint(b, o + eid.len);
+      const dataStart = o + eid.len + es.len;
+      if (eid.v === 0x1549A966) {
+        if (es.unknown) return null;
+        const dataEnd = dataStart + es.v;
+        let scale = 1000000, durOff = -1, durLen = 0, p = dataStart;
+        while (p < dataEnd) {
+          const cid = vint(b, p, true), cs = vint(b, p + cid.len), cd = p + cid.len + cs.len;
+          if (cid.v === 0x2AD7B1) { scale = 0; for (let i = 0; i < cs.v; i++) scale = scale * 256 + b[cd + i]; }
+          else if (cid.v === 0x4489) { durOff = cd; durLen = cs.v; }
+          p = cd + cs.v;
+        }
+        const ticks = durMs * 1e6 / (scale || 1000000);
+        if (durOff >= 0 && (durLen === 8 || durLen === 4)) {
+          const out = b.slice();
+          const odv = new DataView(out.buffer);
+          if (durLen === 8) odv.setFloat64(durOff, ticks); else odv.setFloat32(durOff, ticks);
+          return [out];
+        }
+        const durEl = new Uint8Array(11);
+        durEl.set([0x44, 0x89, 0x88]);
+        new DataView(durEl.buffer).setFloat64(3, ticks);
+        const parts = [];
+        if (seg.unknown) parts.push(b.subarray(0, o));
+        else parts.push(b.subarray(0, segSizeOff), size8(seg.v + (8 - es.len) + 11), b.subarray(segData, o));
+        parts.push(b.subarray(o, o + eid.len), size8(es.v + 11), b.subarray(dataStart, dataEnd), durEl, b.subarray(dataEnd));
+        return parts;
+      }
+      if (es.unknown) return null;
+      o = dataStart + es.v;
+    }
+    return null;
+  }
+
+  return { mp4, webm };
+})();
+
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const canvas = $('#gl'), video = $('#v'), statusEl = $('#status');
+  const playBtn = $('#play'), playIcon = $('#playIcon'), exportBtn = $('#export'), exportLabel = $('#exportLabel');
+  const snapBtn = $('#snap'), loadBtn = $('#load'), fileInput = $('#file');
+  const saveRow = $('#saveRow'), saveBtn = $('#save'), saveMeta = $('#saveMeta');
+  const recBadge = $('#recBadge'), recTime = $('#recTime'), progress = $('#progress'), progressBar = $('#progressBar');
+  const logo = $('#logo');
+
+  const setStatus = (t) => { statusEl.textContent = t; };
+
+  /* ---------- Effect definitions ---------- */
+  const MODULES = [
+    { id: 'rgb', name: 'Separazione RGB', params: [
+      { k: 'rgb', label: 'Intensità', def: 0.3 },
+      { k: 'rgbAngle', label: 'Direzione', min: 0, max: 360, step: 1, def: 0, fmt: 'deg' } ] },
+    { id: 'glitch', name: 'Glitch digitale', params: [
+      { k: 'glitch', label: 'Quantità', def: 0.4 },
+      { k: 'block', label: 'Dimensione dei blocchi', def: 0.5 },
+      { k: 'gSpeed', label: 'Velocità', def: 0.5 } ] },
+    { id: 'vhs', name: 'VHS', params: [
+      { k: 'wobble', label: 'Ondeggiamento del nastro', def: 0.4 },
+      { k: 'track', label: 'Disturbo di tracking', def: 0.35 },
+      { k: 'bleed', label: 'Sbavatura del colore', def: 0.5 } ] },
+    { id: 'crt', name: 'Schermo CRT', params: [
+      { k: 'scan', label: 'Linee di scansione', def: 0.5 },
+      { k: 'curve', label: 'Curvatura', def: 0.35 },
+      { k: 'mask', label: 'Griglia RGB', def: 0.3 },
+      { k: 'vig', label: 'Vignettatura', def: 0.4 } ] },
+    { id: 'bit', name: '8-bit', params: [
+      { k: 'pix', label: 'Dimensione dei pixel', def: 0.3 },
+      { k: 'post', label: 'Riduzione dei colori', def: 0.6 },
+      { k: 'dither', label: 'Dithering', def: 0.5 } ] },
+    { id: 'film', name: 'Pellicola e colore', params: [
+      { k: 'grain', label: 'Grana', def: 0.35 },
+      { k: 'fade', label: 'Viraggio seppia', def: 0.4 },
+      { k: 'flicker', label: 'Sfarfallio', def: 0.3 },
+      { k: 'sat', label: 'Saturazione', min: 0, max: 2, def: 1, neutral: 1 },
+      { k: 'hue', label: 'Tonalità', min: -180, max: 180, step: 1, def: 0, fmt: 'hue' } ] },
+    { id: 'trail', name: 'Scie', params: [
+      { k: 'trail', label: 'Persistenza', def: 0.5 },
+      { k: 'drift', label: 'Deriva', def: 0.3 } ] },
+  ];
+  const PARAMS = [];
+  const modOf = {};
+  for (const m of MODULES) for (const p of m.params) {
+    p.min ??= 0; p.max ??= 1; p.step ??= 0.01; p.fmt ??= 'pct'; p.neutral ??= 0;
+    PARAMS.push(p); modOf[p.k] = m.id;
+  }
+
+  const PRESETS = [
+    { name: "VHS '89", vals: { wobble: .45, track: .4, bleed: .6, rgb: .12, scan: .25, vig: .35, grain: .22, fade: .25, sat: .85 } },
+    { name: 'Glitch', vals: { rgb: .4, glitch: .45, block: .45, gSpeed: .55, trail: .35, drift: .4 } },
+    { name: 'CRT arcade', vals: { scan: .75, curve: .55, mask: .55, vig: .55, rgb: .1, bleed: .25, sat: 1.15 } },
+    { name: '8-bit', vals: { pix: .45, post: .75, dither: .7, sat: 1.3 } },
+    { name: 'Super 8', vals: { grain: .55, fade: .7, flicker: .5, sat: .75, hue: 6, vig: .6, wobble: .12 } },
+    { name: 'Vaporwave', vals: { hue: -28, sat: 1.5, rgb: .35, bleed: .35, scan: .3, trail: .4, drift: .2, fade: .12 } },
+    { name: 'Pulito', vals: {} },
+  ];
+  const RANDOM = PRESETS.length;
+
+  const state = {};
+  const modOn = {};
+  let seed = Math.random();
+  let activePreset = -1;
+
+  const eff = (k) => {
+    const p = PARAMS.find((x) => x.k === k);
+    return modOn[modOf[k]] ? state[k] : p.neutral;
+  };
+
+  function applyPreset(i) {
+    const vals = PRESETS[i].vals;
+    for (const m of MODULES) {
+      const on = m.params.some((p) => p.k in vals);
+      modOn[m.id] = on;
+      for (const p of m.params) state[p.k] = (p.k in vals) ? vals[p.k] : (on ? p.neutral : p.def);
+    }
+    activePreset = i;
+    sync();
+  }
+
+  function randomize() {
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    const picks = MODULES.map(() => Math.random() < 0.45);
+    while (picks.filter(Boolean).length < 2) picks[Math.floor(Math.random() * picks.length)] = true;
+    MODULES.forEach((m, i) => {
+      modOn[m.id] = picks[i];
+      for (const p of m.params) {
+        let v;
+        if (p.k === 'sat') v = rnd(0.6, 1.6);
+        else if (p.k === 'hue') v = Math.random() < 0.5 ? 0 : Math.round(rnd(-60, 60));
+        else if (p.k === 'rgbAngle') v = Math.random() < 0.6 ? 0 : Math.round(rnd(0, 360));
+        else v = Math.pow(Math.random(), 1.3) * 0.8;
+        state[p.k] = Math.round(v / p.step) * p.step;
+      }
+    });
+    seed = Math.random();
+    activePreset = RANDOM;
+    sync();
+  }
+
+  /* ---------- UI ---------- */
+  const fmt = (p, v) => {
+    if (p.fmt === 'deg') return Math.round(v) + '°';
+    if (p.fmt === 'hue') return (v > 0 ? '+' : '') + Math.round(v) + '°';
+    return Math.round(v * 100) + '%';
+  };
+  const ui = { mods: {}, ctls: {} };
+  const rack = $('#rack');
+  for (const m of MODULES) {
+    const el = document.createElement('div');
+    el.className = 'mod';
+    const head = document.createElement('button');
+    head.type = 'button';
+    head.className = 'power';
+    head.innerHTML = '<span class="led" aria-hidden="true"></span><span class="mname"></span><span class="state"></span>';
+    head.querySelector('.mname').textContent = m.name;
+    head.addEventListener('click', () => { modOn[m.id] = !modOn[m.id]; activePreset = -1; sync(); });
+    el.append(head);
+    const body = document.createElement('div');
+    body.className = 'mod-body';
+    for (const p of m.params) {
+      const row = document.createElement('div');
+      row.className = 'ctl';
+      const id = 'p-' + p.k;
+      const label = document.createElement('label');
+      label.htmlFor = id; label.textContent = p.label;
+      const out = document.createElement('output');
+      out.htmlFor = id;
+      const input = document.createElement('input');
+      input.type = 'range'; input.id = id;
+      input.min = p.min; input.max = p.max; input.step = p.step;
+      input.addEventListener('input', () => {
+        state[p.k] = parseFloat(input.value);
+        modOn[m.id] = true;
+        activePreset = -1;
+        sync();
+      });
+      row.append(label, out, input);
+      body.append(row);
+      ui.ctls[p.k] = { input, out, p };
+    }
+    el.append(body);
+    rack.append(el);
+    ui.mods[m.id] = { el, head };
+  }
+
+  const presetsEl = $('#presets');
+  const chips = [];
+  PRESETS.forEach((pr, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = pr.name;
+    b.addEventListener('click', () => applyPreset(i));
+    presetsEl.append(b); chips.push(b);
+  });
+  {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = 'Casuale';
+    b.addEventListener('click', randomize);
+    presetsEl.insertBefore(b, chips[chips.length - 1]);
+    chips.push(b);
+  }
+  applyPreset(0);
+
+  function sync() {
+    for (const m of MODULES) {
+      const { el, head } = ui.mods[m.id];
+      const on = !!modOn[m.id];
+      el.dataset.on = on;
+      head.setAttribute('aria-pressed', on);
+      head.querySelector('.state').textContent = on ? 'Attivo' : 'Spento';
+    }
+    for (const k in ui.ctls) {
+      const { input, out, p } = ui.ctls[k];
+      const v = state[k];
+      if (parseFloat(input.value) !== v) input.value = v;
+      out.textContent = fmt(p, v);
+      input.style.setProperty('--fill', ((v - p.min) / (p.max - p.min) * 100) + '%');
+    }
+    chips.forEach((c, i) => c.setAttribute('aria-pressed', i === activePreset));
+    logo.style.setProperty('--split', (2 + eff('rgb') * 8).toFixed(1));
+  }
+
+  /* ---------- WebGL ---------- */
+  const gl = canvas.getContext('webgl', { alpha: false, antialias: false, premultipliedAlpha: false });
+  if (!gl) {
+    setStatus('Questo browser non supporta WebGL, che serve per applicare gli effetti.');
+    return;
+  }
+
+  const VERT = `
+attribute vec2 aPos;
+varying vec2 vUv;
+void main(){ vUv = aPos*0.5 + 0.5; gl_Position = vec4(aPos, 0.0, 1.0); }`;
+
+  const COMMON = `
+#ifdef GL_FRAGMENT_PRECISION_HIGH
+precision highp float;
+#else
+precision mediump float;
+#endif
+varying vec2 vUv;
+uniform vec2 uRes;
+uniform float uTime;
+uniform float uSeed;
+float h21(vec2 p){ p = fract(p*vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x*p.y); }
+float trackBand(float y, float t){
+  float pos = fract(-t*0.11 + uSeed);
+  float d = abs(y - pos); d = min(d, 1.0 - d);
+  return 1.0 - smoothstep(0.0, 0.07, d);
+}
+vec2 curveUv(vec2 uv, float k){
+  vec2 c = uv*2.0 - 1.0;
+  c += c*(c.yx*c.yx)*k*0.25;
+  return c*0.5 + 0.5;
+}
+`;
+
+  const FX = COMMON + `
+uniform sampler2D uTex;
+uniform sampler2D uPrev;
+uniform float u_rgb; uniform float u_rgbAngle;
+uniform float u_glitch; uniform float u_block; uniform float u_gSpeed;
+uniform float u_wobble; uniform float u_track; uniform float u_bleed;
+uniform float u_curve;
+uniform float u_pix; uniform float u_post; uniform float u_dither;
+uniform float u_fade; uniform float u_sat; uniform float u_hue;
+uniform float u_trail; uniform float u_drift;
+
+float bayer2(vec2 a){ a = floor(a); return fract(a.x*0.5 + a.y*a.y*0.75); }
+float bayer4(vec2 a){ return bayer2(0.5*a)*0.25 + bayer2(a); }
+vec3 toYiq(vec3 c){ return vec3(dot(c, vec3(0.299, 0.587, 0.114)), dot(c, vec3(0.596, -0.274, -0.322)), dot(c, vec3(0.211, -0.523, 0.312))); }
+vec3 toRgb(vec3 c){ return vec3(c.x + 0.956*c.y + 0.621*c.z, c.x - 0.272*c.y - 0.647*c.z, c.x - 1.106*c.y + 1.703*c.z); }
+vec3 samp(vec2 uv, vec2 off){
+  return vec3(texture2D(uTex, uv + off).r, texture2D(uTex, uv).g, texture2D(uTex, uv - off).b);
+}
+
+void main(){
+  vec2 uv = vUv;
+  float t = uTime;
+  if (u_curve > 0.0) uv = curveUv(uv, u_curve);
+  if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) { gl_FragColor = vec4(0.0, 0.0, 0.0, 1.0); return; }
+
+  if (u_wobble > 0.0) {
+    float line = floor(uv.y*uRes.y*0.5);
+    uv.x += u_wobble*(sin(uv.y*24.0 + t*2.3)*0.003 + sin(uv.y*90.0 - t*7.0)*0.0012 + (h21(vec2(line, floor(t*30.0))) - 0.5)*0.004);
+  }
+  if (u_track > 0.0) {
+    float band = trackBand(uv.y, t)*u_track;
+    float head = (1.0 - smoothstep(0.0, 0.015 + 0.05*u_track, uv.y))*u_track;
+    float j = h21(vec2(floor(uv.y*180.0), floor(t*24.0))) - 0.5;
+    uv.x += j*(band*0.08 + head*0.06);
+  }
+
+  float gflag = 0.0;
+  if (u_glitch > 0.0) {
+    float ts = floor(t*mix(2.0, 24.0, u_gSpeed));
+    float burst = step(0.92 - u_glitch*0.87, h21(vec2(ts, 3.7 + uSeed*11.0)));
+    float rows = mix(48.0, 6.0, u_block);
+    float row = floor(uv.y*rows);
+    if (h21(vec2(row, ts + uSeed*17.0)) < u_glitch*0.55*burst) {
+      gflag = 1.0;
+      uv.x += (h21(vec2(row*1.7, ts + 0.5)) - 0.5)*0.4*u_glitch;
+    }
+    vec2 cell = floor(uv*vec2(rows*1.5, rows));
+    if (h21(cell + vec2(ts*0.37, uSeed)) < u_glitch*0.1*burst) {
+      gflag = max(gflag, 0.5);
+      uv += (vec2(h21(cell + 1.3), h21(cell + 7.1)) - 0.5)*0.25*u_glitch;
+    }
+    uv = fract(uv);
+  }
+
+  float pxs = 1.0;
+  if (u_pix > 0.0) {
+    pxs = floor(1.0 + u_pix*u_pix*40.0);
+    vec2 grid = uRes/pxs;
+    uv = (floor(uv*grid) + 0.5)/grid;
+  }
+
+  float ang = radians(u_rgbAngle);
+  vec2 off = vec2(cos(ang), sin(ang))*(u_rgb*0.012 + gflag*0.01*u_glitch);
+  vec3 col = samp(uv, off);
+
+  if (u_bleed > 0.0) {
+    float s = u_bleed*0.0035;
+    vec3 acc = col;
+    acc += samp(uv - vec2(s, 0.0), off);
+    acc += samp(uv - vec2(s*2.0, 0.0), off);
+    acc += samp(uv - vec2(s*3.0, 0.0), off);
+    acc += samp(uv - vec2(s*4.0, 0.0), off);
+    acc /= 5.0;
+    vec3 a = toYiq(col);
+    vec3 b = toYiq(acc);
+    col = toRgb(vec3(mix(a.x, b.x, u_bleed*0.3), mix(a.yz, b.yz*1.2, u_bleed)));
+  }
+
+  if (gflag > 0.9 && h21(vec2(floor(uv.y*14.0), floor(t*10.0) + uSeed)) < 0.4) col = col.brg;
+
+  if (u_post > 0.0 || u_dither > 0.0) {
+    float lv = floor(mix(16.0, 2.0, u_post));
+    float d = (bayer4(gl_FragCoord.xy/pxs) - 0.5)*u_dither;
+    col = floor(clamp(col, 0.0, 1.0)*(lv - 1.0) + 0.5 + d)/(lv - 1.0);
+  }
+
+  vec3 y = toYiq(col);
+  float hr = radians(u_hue);
+  float cs = cos(hr);
+  float sn = sin(hr);
+  y.yz = vec2(y.y*cs - y.z*sn, y.y*sn + y.z*cs)*u_sat;
+  col = toRgb(y);
+
+  if (u_fade > 0.0) {
+    vec3 sep = vec3(dot(col, vec3(0.393, 0.769, 0.189)), dot(col, vec3(0.349, 0.686, 0.168)), dot(col, vec3(0.272, 0.534, 0.131)));
+    col = mix(col, sep, u_fade*0.75);
+    col = mix(col, vec3(0.10, 0.08, 0.06) + col*0.80, u_fade);
+  }
+  col = clamp(col, 0.0, 1.0);
+
+  if (u_trail > 0.0) {
+    float tq = floor(t*12.0);
+    vec2 drift = vec2(0.0, 0.006*u_drift) + (vec2(h21(vec2(tq, 1.0)), h21(vec2(tq, 2.0))) - 0.5)*0.01*u_drift;
+    vec3 prev = texture2D(uPrev, vUv - drift).rgb;
+    col = max(col, prev*(0.55 + u_trail*0.42));
+  }
+  gl_FragColor = vec4(col, 1.0);
+}`;
+
+  const DISP = COMMON + `
+uniform sampler2D uTex;
+uniform float u_curve; uniform float u_scan; uniform float u_mask; uniform float u_vig;
+uniform float u_grain; uniform float u_flicker; uniform float u_track;
+void main(){
+  vec2 uv = vUv;
+  if (u_curve > 0.0) uv = curveUv(uv, u_curve);
+  if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) { gl_FragColor = vec4(0.0, 0.0, 0.0, 1.0); return; }
+  vec3 col = texture2D(uTex, vUv).rgb;
+  float t = uTime;
+
+  if (u_track > 0.0) {
+    float band = trackBand(uv.y, t)*u_track;
+    float head = (1.0 - smoothstep(0.0, 0.015 + 0.05*u_track, uv.y))*u_track;
+    band = max(band, head*0.8);
+    float n = h21(vec2(floor(gl_FragCoord.y/2.0)*1.3 + floor(gl_FragCoord.x/3.0), floor(t*30.0)));
+    col = mix(col, vec3(dot(col, vec3(0.333))), band*0.5);
+    col += band*(n*0.45 + step(0.94, n)*0.45);
+  }
+  if (u_scan > 0.0) {
+    float s = 0.5 + 0.5*sin(uv.y*uRes.y/3.0*6.2831853);
+    col *= (1.0 - u_scan*0.55*(1.0 - s))*(1.0 + u_scan*0.15);
+  }
+  if (u_mask > 0.0) {
+    float m = mod(gl_FragCoord.x, 3.0);
+    vec3 mk = m < 1.0 ? vec3(1.0, 0.55, 0.55) : (m < 2.0 ? vec3(0.55, 1.0, 0.55) : vec3(0.55, 0.55, 1.0));
+    col *= mix(vec3(1.0), mk*1.3, u_mask);
+  }
+  if (u_flicker > 0.0) col *= 1.0 - u_flicker*0.2*h21(vec2(floor(t*20.0), 9.1));
+  if (u_grain > 0.0) col += (h21(gl_FragCoord.xy + fract(t*7.13)*391.0) - 0.5)*u_grain*0.28;
+  if (u_vig > 0.0) { vec2 q = uv - 0.5; col *= clamp(1.0 - u_vig*dot(q, q)*2.6, 0.0, 1.0); }
+  gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
+}`;
+
+  function compile(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function program(fsrc) {
+    const p = gl.createProgram();
+    gl.attachShader(p, compile(gl.VERTEX_SHADER, VERT));
+    gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fsrc));
+    gl.bindAttribLocation(p, 0, 'aPos');
+    gl.linkProgram(p);
+    if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+    const u = {};
+    for (const n of ['uTex', 'uPrev', 'uRes', 'uTime', 'uSeed', ...PARAMS.map((x) => 'u_' + x.k)]) u[n] = gl.getUniformLocation(p, n);
+    return { p, u };
+  }
+  let fx, disp;
+  try { fx = program(FX); disp = program(DISP); }
+  catch (e) {
+    console.error(e);
+    setStatus('Il browser non è riuscito a preparare gli effetti grafici.');
+    return;
+  }
+
+  const quad = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+
+  function makeTex(w, h) {
+    const t = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    if (w) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    return t;
+  }
+  const srcTex = makeTex();
+  let W = 960, H = 540, fbTex = [], fbs = [], ping = 0;
+
+  function resize(w, h) {
+    W = w; H = h;
+    canvas.width = w; canvas.height = h;
+    fbTex.forEach((t) => gl.deleteTexture(t));
+    fbs.forEach((f) => gl.deleteFramebuffer(f));
+    fbTex = [makeTex(w, h), makeTex(w, h)];
+    fbs = fbTex.map((t) => {
+      const f = gl.createFramebuffer();
+      gl.bindFramebuffer(gl.FRAMEBUFFER, f);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0);
+      gl.clearColor(0, 0, 0, 1);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+      return f;
+    });
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  }
+  resize(960, 540);
+
+  function setUniforms(prog, t) {
+    const u = prog.u;
+    gl.uniform2f(u.uRes, W, H);
+    gl.uniform1f(u.uTime, t);
+    gl.uniform1f(u.uSeed, seed);
+    for (const p of PARAMS) {
+      const loc = u['u_' + p.k];
+      if (loc) gl.uniform1f(loc, eff(p.k));
+    }
+  }
+
+  /* ---------- Test pattern shown before a video is loaded ---------- */
+  const tp = document.createElement('canvas');
+  tp.width = 960; tp.height = 540;
+  const tc = tp.getContext('2d');
+  const TOP = ['#bfbfbf', '#bfbf00', '#00bfbf', '#00bf00', '#bf00bf', '#bf0000', '#0000bf'];
+  const MID = ['#0000bf', '#141414', '#bf00bf', '#141414', '#00bfbf', '#141414', '#bfbfbf'];
+  const pad = (n) => String(n).padStart(2, '0');
+  function drawPattern(t) {
+    const w = 960, h = 540, bw = w / 7, h1 = Math.round(h * 0.62), h2 = Math.round(h * 0.08);
+    for (let i = 0; i < 7; i++) {
+      tc.fillStyle = TOP[i]; tc.fillRect(Math.floor(i * bw), 0, Math.ceil(bw) + 1, h1);
+      tc.fillStyle = MID[i]; tc.fillRect(Math.floor(i * bw), h1, Math.ceil(bw) + 1, h2);
+    }
+    const g = tc.createLinearGradient(0, 0, w, 0);
+    g.addColorStop(0, '#000'); g.addColorStop(1, '#fff');
+    tc.fillStyle = g; tc.fillRect(0, h1 + h2, w, h - h1 - h2);
+
+    const x = w / 2 + Math.sin(t * 0.8) * w * 0.38;
+    const y = h / 2 + Math.sin(t * 1.3) * h * 0.34;
+    tc.beginPath(); tc.arc(x, y, 34, 0, Math.PI * 2);
+    tc.fillStyle = '#fff'; tc.fill();
+    tc.lineWidth = 6; tc.strokeStyle = '#000'; tc.stroke();
+
+    const fr = Math.floor(t * 25);
+    const tcStr = `${pad(Math.floor(fr / 90000) % 24)}:${pad(Math.floor(fr / 1500) % 60)}:${pad(Math.floor(fr / 25) % 60)}:${pad(fr % 25)}`;
+    tc.fillStyle = 'rgba(0,0,0,.72)';
+    tc.fillRect(w / 2 - 220, h * 0.31 - 46, 440, 92);
+    tc.fillStyle = '#fff';
+    tc.font = '800 62px Archivo, Arial, sans-serif';
+    tc.textAlign = 'center'; tc.textBaseline = 'middle';
+    tc.fillText(tcStr, w / 2, h * 0.31 + 3);
+  }
+
+  /* ---------- Video & audio ---------- */
+  let hasVideo = false, objUrl = null, baseName = 'video';
+  let actx = null, aDest = null;
+  function ensureAudio() {
+    if (actx) return;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      actx = new AC();
+      const src = actx.createMediaElementSource(video);
+      aDest = actx.createMediaStreamDestination();
+      src.connect(actx.destination);
+      src.connect(aDest);
+    } catch (e) { console.warn(e); }
+  }
+  async function resumeAudio() {
+    if (actx && actx.state === 'suspended') { try { await actx.resume(); } catch (e) {} }
+  }
+
+  fileInput.addEventListener('click', () => { ensureAudio(); resumeAudio(); });
+  fileInput.addEventListener('change', () => {
+    const f = fileInput.files && fileInput.files[0];
+    if (f) loadFile(f);
+    fileInput.value = '';
+  });
+  let dragDepth = 0;
+  window.addEventListener('dragenter', (e) => { e.preventDefault(); if (!exporting) { dragDepth++; document.body.classList.add('dragging'); } });
+  window.addEventListener('dragleave', () => { dragDepth = Math.max(0, dragDepth - 1); if (!dragDepth) document.body.classList.remove('dragging'); });
+  window.addEventListener('dragover', (e) => e.preventDefault());
+  window.addEventListener('drop', (e) => {
+    e.preventDefault(); dragDepth = 0; document.body.classList.remove('dragging');
+    const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    if (f && !exporting) { ensureAudio(); resumeAudio(); loadFile(f); }
+  });
+  function loadFile(f) {
+    if (f.type && !/^video\//.test(f.type)) { setStatus('Questo file non è un video. Scegli un MP4, MOV o WebM.'); return; }
+    if (objUrl) URL.revokeObjectURL(objUrl);
+    objUrl = URL.createObjectURL(f);
+    baseName = f.name.replace(/\.[^.]+$/, '').replace(/[^\w\-]+/g, '-').slice(0, 60) || 'video';
+    hasVideo = false;
+    result = null; saveRow.hidden = true;
+    setStatus('Caricamento del video…');
+    video.loop = true;
+    video.src = objUrl;
+    video.load();
+    updateUI();
+  }
+  video.addEventListener('loadedmetadata', () => {
+    const vw = video.videoWidth, vh = video.videoHeight;
+    if (!vw || !vh) return;
+    const k = Math.min(1, 1280 / Math.max(vw, vh));
+    resize(Math.max(2, Math.round(vw * k / 2) * 2), Math.max(2, Math.round(vh * k / 2) * 2));
+    hasVideo = true;
+    setStatus("Video caricato. Regola gli effetti, poi esporta: l'esportazione avviene in tempo reale e dura quanto il video.");
+    updateUI();
+    resumeAudio().then(() => video.play()).catch(() => {});
+  });
+  video.addEventListener('error', () => {
+    if (!video.getAttribute('src')) return;
+    hasVideo = false;
+    resize(960, 540);
+    setStatus('Questo formato non si apre nel browser. Prova con un file MP4 (H.264).');
+    updateUI();
+  });
+  video.addEventListener('play', updateUI);
+  video.addEventListener('pause', updateUI);
+
+  playBtn.addEventListener('click', async () => {
+    if (!hasVideo || exporting) return;
+    ensureAudio(); await resumeAudio();
+    if (video.paused) {
+      try { await video.play(); } catch (e) { setStatus('Tocca di nuovo ▶ per avviare il video.'); }
+    } else video.pause();
+  });
+
+  /* ---------- Downloads ---------- */
+  let downloads = null;
+  (async () => {
+    try {
+      if (window.claude && typeof window.claude.use === 'function') downloads = await window.claude.use('downloads');
+    } catch (e) { downloads = null; }
+  })();
+
+  const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+  function linkDownload(data, filename) {
+    const url = URL.createObjectURL(data instanceof Blob ? data : new Blob([data]));
+    const a = document.createElement('a');
+    a.href = url; a.download = filename; a.rel = 'noopener';
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  }
+  async function saveFile(data, filename, okMsg) {
+    if (!downloads) {
+      if (!framed) { linkDownload(data, filename); setStatus(okMsg); return; }
+      setStatus('Il salvataggio dei file non è disponibile in questa vista.');
+      return;
+    }
+    try {
+      await downloads.save({ filename, data });
+      setStatus(okMsg);
+    } catch (e) {
+      const c = e && e.code;
+      if (c === 'declined') setStatus('Salvataggio annullato.');
+      else if (c === 'too_large') setStatus('Il file è troppo grande per essere salvato da qui. Prova con un video più corto.');
+      else if (c === 'rate_limited') setStatus("C'è già una richiesta di salvataggio aperta.");
+      else setStatus('Non è stato possibile salvare il file.');
+    }
+  }
+
+  let snapPending = false;
+  snapBtn.addEventListener('click', () => { snapPending = true; });
+
+  /* ---------- Export ---------- */
+  let rec = null, chunks = [], exporting = false, cancelled = false, result = null, recStart = 0, finalizing = false;
+
+  function pickMime() {
+    if (typeof MediaRecorder === 'undefined' || !MediaRecorder.isTypeSupported) return '';
+    const c = ['video/mp4;codecs=avc1.42E01E,mp4a.40.2', 'video/mp4', 'video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm'];
+    return c.find((m) => MediaRecorder.isTypeSupported(m)) || '';
+  }
+  function seekTo(t) {
+    return new Promise((res) => {
+      if (Math.abs(video.currentTime - t) < 0.01) return res();
+      const done = () => { video.removeEventListener('seeked', done); res(); };
+      video.addEventListener('seeked', done);
+      video.currentTime = t;
+      setTimeout(done, 2000);
+    });
+  }
+
+  async function startExport() {
+    if (!hasVideo || exporting) return;
+    if (typeof MediaRecorder === 'undefined' || !canvas.captureStream) {
+      setStatus('Questo browser non può registrare il video dalla pagina. Prova con Chrome, Edge o Safari aggiornati.');
+      return;
+    }
+    ensureAudio(); await resumeAudio();
+    const stream = canvas.captureStream(30);
+    if (aDest) aDest.stream.getAudioTracks().forEach((tr) => stream.addTrack(tr));
+    const mime = pickMime();
+    try {
+      rec = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 10000000 } : { videoBitsPerSecond: 10000000 });
+    } catch (e) {
+      try { rec = new MediaRecorder(stream); }
+      catch (e2) { setStatus('La registrazione non è supportata in questo browser.'); return; }
+    }
+    chunks = []; result = null; cancelled = false; saveRow.hidden = true;
+    exporting = true; updateUI();
+    setStatus('Esportazione in corso. Puoi muovere i cursori: le modifiche finiscono nel video. Tieni la pagina in primo piano fino alla fine.');
+    video.pause();
+    video.loop = false;
+    await seekTo(0);
+    rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+    rec.onstop = onRecStop;
+    rec.start(500);
+    recStart = performance.now();
+    try { await video.play(); }
+    catch (e) { cancelled = true; rec.stop(); setStatus('Non è stato possibile avviare il video per l’esportazione.'); }
+  }
+  function cancelExport() {
+    cancelled = true;
+    video.pause();
+    if (rec && rec.state !== 'inactive') rec.stop();
+  }
+  video.addEventListener('ended', () => {
+    if (exporting && rec && rec.state !== 'inactive') rec.stop();
+  });
+  async function finalize(raw, ext, ms) {
+    try {
+      const ab = await raw.arrayBuffer();
+      const parts = ext === 'mp4' ? Remux.mp4(ab) : Remux.webm(ab, ms);
+      if (parts) return new Blob(parts, { type: ext === 'mp4' ? 'video/mp4' : 'video/webm' });
+    } catch (e) { console.warn('Finalize failed, keeping the original file', e); }
+    return raw;
+  }
+  async function onRecStop() {
+    const recMs = performance.now() - recStart;
+    exporting = false;
+    video.loop = true;
+    try { rec.stream.getVideoTracks().forEach((t) => t.stop()); } catch (e) {}
+    if (cancelled) {
+      if (!/avviare/.test(statusEl.textContent)) setStatus('Esportazione annullata.');
+      updateUI();
+      return;
+    }
+    const type = rec.mimeType || pickMime() || 'video/webm';
+    const ext = /mp4/.test(type) ? 'mp4' : 'webm';
+    finalizing = true;
+    setStatus('Sto preparando il file…');
+    updateUI();
+    const blob = await finalize(new Blob(chunks, { type }), ext, recMs);
+    chunks = [];
+    finalizing = false;
+    result = { blob, ext };
+    const mb = (blob.size / 1048576).toLocaleString('it-IT', { maximumFractionDigits: 1 });
+    saveMeta.textContent = `${ext.toUpperCase()}, ${mb} MB`;
+    saveRow.hidden = false;
+    setStatus('Video pronto.');
+    updateUI();
+    seekTo(0).then(() => video.play()).catch(() => {});
+  }
+  exportBtn.addEventListener('click', () => { exporting ? cancelExport() : startExport(); });
+  saveBtn.addEventListener('click', () => {
+    if (!result) return;
+    saveFile(result.blob, `glitchbox-${baseName}.${result.ext}`, 'Video salvato.');
+  });
+
+  function updateUI() {
+    playBtn.disabled = !hasVideo || exporting;
+    const playing = hasVideo && !video.paused;
+    playBtn.setAttribute('aria-label', playing ? 'Pausa' : 'Riproduci');
+    playIcon.textContent = playing ? '❚❚' : '▶\uFE0E';
+    exportBtn.disabled = !hasVideo || finalizing;
+    exportBtn.classList.toggle('recording', exporting);
+    exportLabel.textContent = exporting ? 'Annulla' : 'Esporta video';
+    fileInput.disabled = exporting;
+    loadBtn.classList.toggle('is-disabled', exporting);
+    recBadge.hidden = !exporting;
+    progress.hidden = !exporting;
+  }
+
+  const mmss = (s) => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + pad(s % 60); };
+
+  /* ---------- Render loop ---------- */
+  const t0 = performance.now();
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const t = (now - t0) / 1000;
+
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, srcTex);
+    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+    if (hasVideo) {
+      if (video.readyState >= 2) {
+        try { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, video); } catch (e) {}
+      }
+    } else {
+      drawPattern(t);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, tp);
+    }
+
+    const read = ping, write = 1 - ping;
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fbs[write]);
+    gl.viewport(0, 0, W, H);
+    gl.useProgram(fx.p);
+    setUniforms(fx, t);
+    gl.uniform1i(fx.u.uTex, 0);
+    gl.activeTexture(gl.TEXTURE1);
+    gl.bindTexture(gl.TEXTURE_2D, fbTex[read]);
+    gl.uniform1i(fx.u.uPrev, 1);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.viewport(0, 0, W, H);
+    gl.useProgram(disp.p);
+    setUniforms(disp, t);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, fbTex[write]);
+    gl.uniform1i(disp.u.uTex, 0);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    ping = write;
+
+    if (snapPending) {
+      snapPending = false;
+      const name = hasVideo ? `glitchbox-${baseName}.png` : 'glitchbox-barre.png';
+      canvas.toBlob((b) => { if (b) saveFile(b, name, 'Fotogramma salvato.'); }, 'image/png');
+    }
+    if (exporting) {
+      const d = video.duration;
+      recTime.textContent = mmss(video.currentTime) + (isFinite(d) ? ' / ' + mmss(d) : '');
+      progressBar.style.width = (isFinite(d) && d > 0 ? Math.min(100, video.currentTime / d * 100) : 0) + '%';
+    }
+  }
+
+  updateUI();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
